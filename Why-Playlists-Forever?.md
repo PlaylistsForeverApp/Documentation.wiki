@@ -28,6 +28,8 @@ Playlists Forever safeguards our data by:
     - Backups are restored automatically when reinstalling Playlists Forever, such as when setting up a new or replacement device
 - Allowing us to export our entire database to a user-friendly spreadsheet whenever we wish
 
+With Playlists Forever in our toolbox of favorite apps, we can maintain, preserve and safeguard our music library - FOREVER.
+
 ## 2. We Really, Really Want Powerful Tools For Our Music Data
 _(Let's Never Say Minimum Viable Product Again. Ever.)_
 
