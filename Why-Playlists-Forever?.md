@@ -10,22 +10,23 @@ What could go wrong?  At first, our files move or our subscription service rearr
 
 So, we need an app we trust to keep our data intact and lets us keep it - FOREVER.
 
-Playlists Forever keeps your database of playlists and tracks on your device, separate from Spotify.
+Playlists Forever keeps our database of playlists and tracks on our devices, separate from Spotify.
 
-Playlists Forever keeps your data intact by:
+Playlists Forever keeps our data intact by:
 - Automatically rematching locally matched playlist tracks, when played, to available local files when files are moved or deleted
 - Automatically rematching unavailable Spotify matched playlist tracks, when played, to available Spotify tracks
-- Notifying you of Spotify auto-rematch and displaying a match quality indicator so you can easily find and review
+- Notifying us of Spotify auto-rematch and displaying a match quality indicator so we can easily find and review
 - Any track can be replaced via search and replace, which updates all playlists
 - Tracks that are unavailable and have no matches are still displayed for search and replace
-- All auto-rematch or search and replace actions carry-over your last played, play count and rating
+- All auto-rematch or search and replace actions carry-over our last played, play count and rating
   - Auto-rematch and search and replace detect when the new match is already in the library, so they'll merge play count
 
-Playlists Forever safeguards your data by:
+Playlists Forever safeguards our data by:
 - Synchronizing playlists to Spotify, where matching tracks are available
-- Backing your database up to Android Auto Backup For Apps, available for Android 6.0 plus
- - Auto Backup For Apps backs up to your Google Drive account and is exempt from storage quotas
+- Backing our databases up to Android Auto Backup For Apps, available for Android 6.0 plus
+ - Auto Backup For Apps backs up to our personal Google Drive account and is exempt from storage quotas
  - Backups are restored automatically when reinstalling Playlists Forever, such as when setting up a new or replacement device
+- Allowing us to export our entire database to a user-friendly spreadsheet whenever we wish
 
 ## 2. We Really, Really Want Powerful Tools For Our Music Data
 _(Let's Never Say Minimum Viable Product Again. Ever.)_
