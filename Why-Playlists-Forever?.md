@@ -33,3 +33,6 @@ _(Let's Never Say Minimum Viable Product Again. Ever.)_
 
 ## 3. We Want A Fast, Responsive User Experience
 _(Yes, Landscape Orientation Support With Super-Size Track Art)_
+
+## 4. Data Lock-In Is Cruel.  We Want To Move Between Music Services!
+_(However, Most Providers Don't Allow This)_
