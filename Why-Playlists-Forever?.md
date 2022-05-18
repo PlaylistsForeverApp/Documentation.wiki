@@ -37,6 +37,8 @@ We have hundreds, perhaps thousands of playlists with gobs of tracks.  It's time
 
 Does our app let give us power over our data?  Almost all music players lack a way to organize playlists by folder or tag - especially on mobile.  Many lack data such as last played date, play count and rating.  And, what about that thumbs down button when we really, really can't take a song anymore???
 
+Playlists Forever aims to give us data, features and tools wrangle our data the way we see fit.  On the high end, organizing playlists by tag on mobile might be a music management first.  On the low end (or perhaps downright mean) we can thumbs down anything anytime we feel grumpy.  It's good to be bad.
+
 ## 3. We Want A Fast, Responsive User Experience
 _(Yes, Landscape Orientation Support With Super-Size Track Art)_
 
