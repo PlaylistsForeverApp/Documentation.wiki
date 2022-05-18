@@ -1,4 +1,5 @@
-# Question #1, the "Big One": Why do we need a new music manager and player and where does Playlists Forever fit in your list of favorite apps?
+# Question #1, the "Big One"
+  Why do we need a new music manager and player and where does Playlists Forever fit in your list of favorite apps?
 
 ## 1. We Need An App That Values Our Data Like We Do
 _(It's Our Data, Can We Trust An App With It?)_
