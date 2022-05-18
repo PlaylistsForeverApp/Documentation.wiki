@@ -33,6 +33,10 @@ With Playlists Forever in our toolbox of favorite apps, we can maintain, preserv
 ## 2. We Really, Really Want Powerful Tools For Our Music Data
 _(Let's Never Say Minimum Viable Product Again. Ever.)_
 
+We have hundreds, perhaps thousands of playlists with gobs of tracks.  It's time to take off the kid gloves and sling data like a professional.
+
+Does our app let give us power over our data?  Almost all music players lack a way to organize playlists by folder or tag - especially on mobile.  Many lack data such as last played date, play count and rating.  And, what about that thumbs down button when we really, really can't take a song anymore???
+
 ## 3. We Want A Fast, Responsive User Experience
 _(Yes, Landscape Orientation Support With Super-Size Track Art)_
 
