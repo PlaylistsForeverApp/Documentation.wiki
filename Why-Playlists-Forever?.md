@@ -4,6 +4,18 @@
 ## 1. We Need An App That Values Our Data Like We Do
 _(It's Our Data, Can We Trust An App With It?)_
 
+We've been listening - a lot.  We know what we like and we're ready to put aside the rest.  It's time to make our _own_ playlist.  After a few minutes (or hours or days or years) we have the _perfect_ track list and order.  Yay!  Now, we need a way to make sure our playlist remains _our_ playlist - FOREVER.
+
+What could go wrong?  At first, our files move or our subscription service rearranges their catalog.  Now we're missing tracks and don't even know it.  Then, even if we buy a music file somewhere else to restore the missing track we have to search and replace the missing tracks by hand.  Tedious!  Worse still, a service like Google Play Music (or any other service) could shut down and we lose everything.  How about someone comes in our house and tosses our prized musical diary in the fire? Ugh!
+
+So, we need an app we trust to keep our data intact and let us keep it - FOREVER.
+
+Playlists Forever keeps your database of playlists and tracks on your device, separate from Spotify.  It keeps your data intact by:
+- Automatically rematching locally matched playlist tracks, when played, to available local files when files are moved or deleted
+- Automatically rematching unavailable Spotify matched playlist tracks, when played, to available Spotify tracks
+- Notifying you of Spotify auto-rematch and displaying a match quality indicator so you can easily find and review
+- All auto-rematch or search and replace actions carry-over your last played, play count and rating
+
 ## 2. We Really, Really Want Powerful Tools For Our Music Data
 _(Let's Never Say Minimum Viable Product Again. Ever.)_
 
