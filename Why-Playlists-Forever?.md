@@ -42,5 +42,13 @@ Playlists Forever aims to give us data, features and tools wrangle our data the 
 ## 3. We Want A Fast, Responsive User Experience
 _(Yes, Landscape Orientation Support With Super-Size Track Art)_
 
+Every mobile app should be fast, have a friendly and responsive layout plus be gorgeous.  Perhaps, and emphasis on the gorgeous when music tracks come with so much high quality artwork.
+
+Playlists Forever aims for a polished feel on-the-glass where we use it most.  For example:
+- Track artwork is displayed as large as possible and decorates all the things whenever possible
+- Drag and drop track reordering is fast and accurate
+- Yes, landscape orientation support compliments the standard portrait at all times.
+    - _(Perfect for the windshield-mounted suction cup cradle - at last!)_
+
 ## 4. Data Lock-In Is Cruel.  We Want To Move Between Music Services!
 _(However, Most Providers Don't Allow This)_
