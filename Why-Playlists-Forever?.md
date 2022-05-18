@@ -14,6 +14,8 @@ Playlists Forever keeps your database of playlists and tracks on your device, se
 - Automatically rematching locally matched playlist tracks, when played, to available local files when files are moved or deleted
 - Automatically rematching unavailable Spotify matched playlist tracks, when played, to available Spotify tracks
 - Notifying you of Spotify auto-rematch and displaying a match quality indicator so you can easily find and review
+- Any track can be replaced via search and replace, which updates all playlists
+- Tracks that are unavailable and have no matches are still displayed for search and replace
 - All auto-rematch or search and replace actions carry-over your last played, play count and rating
   - Auto-rematch and search and replace detect when the new match is already in the library, so they'll merge play count
 
