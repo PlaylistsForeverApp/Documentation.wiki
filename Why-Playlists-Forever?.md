@@ -19,13 +19,13 @@ Playlists Forever keeps our data intact by:
 - Any track can be replaced via search and replace, which updates all playlists
 - Tracks that are unavailable and have no matches are still displayed for search and replace
 - All auto-rematch or search and replace actions carry-over our last played, play count and rating
--- Auto-rematch and search and replace detect when the new match is already in the library, so they'll merge play count
+    - Auto-rematch and search and replace detect when the new match is already in the library, so they'll merge play count
 
 Playlists Forever safeguards our data by:
 - Synchronizing playlists to Spotify, where matching tracks are available
 - Backing our databases up to Android Auto Backup For Apps, available for Android 6.0 plus
--- Auto Backup For Apps backs up to our personal Google Drive account and is exempt from storage quotas
--- Backups are restored automatically when reinstalling Playlists Forever, such as when setting up a new or replacement device
+    - Auto Backup For Apps backs up to our personal Google Drive account and is exempt from storage quotas
+    - Backups are restored automatically when reinstalling Playlists Forever, such as when setting up a new or replacement device
 - Allowing us to export our entire database to a user-friendly spreadsheet whenever we wish
 
 ## 2. We Really, Really Want Powerful Tools For Our Music Data
